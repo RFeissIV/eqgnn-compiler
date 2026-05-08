@@ -2,3 +2,4 @@
 # The compiler runs on numpy only; PyTorch is a soft optional that is loaded
 # lazily inside the emitted module's __init__ when available.
 numpy>=1.24
+scipy>=1.10
