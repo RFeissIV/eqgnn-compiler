@@ -1,0 +1,613 @@
+{
+  "version": "EqGNN Compiler v0.1.0-alpha",
+  "seed": 7,
+  "all_pass": true,
+  "totals": {
+    "pass_1_provenance_and_claim_boundary": {
+      "pass": 5,
+      "n": 5
+    },
+    "pass_2_math_correctness": {
+      "pass": 5,
+      "n": 5
+    },
+    "pass_3_implementation_integrity": {
+      "pass": 25,
+      "n": 25
+    },
+    "pass_4_numerical_stability": {
+      "pass": 5,
+      "n": 5
+    },
+    "pass_5_reproducibility": {
+      "pass": 4,
+      "n": 4
+    },
+    "pass_6_bunn_bundle_math": {
+      "pass": 5,
+      "n": 5
+    },
+    "pass_7_baselines_and_ablation": {
+      "pass": 5,
+      "n": 5
+    },
+    "pass_8_mxn_game_support": {
+      "pass": 5,
+      "n": 5
+    },
+    "pass_9_stronger_eml_audit": {
+      "pass": 8,
+      "n": 8
+    },
+    "pass_10_game_family_benchmark": {
+      "pass": 4,
+      "n": 4
+    },
+    "pass_11_v3_grammar_correctness": {
+      "pass": 5,
+      "n": 5
+    },
+    "pass_12_v3_runner_numerical_correctness": {
+      "pass": 4,
+      "n": 4
+    },
+    "pass_13_v3_search_and_selection": {
+      "pass": 4,
+      "n": 4
+    },
+    "pass_14_v3_heldout_eval": {
+      "pass": 3,
+      "n": 3
+    },
+    "pass_15_v3_emitter_and_claim_boundary": {
+      "pass": 4,
+      "n": 4
+    },
+    "pass_16_gnn_translation_layer": {
+      "pass": 7,
+      "n": 7
+    }
+  },
+  "passes": {
+    "pass_1_provenance_and_claim_boundary": [
+      {
+        "name": "EML labeled optional, not solver",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "ALLOWED_CLAIMS list non-empty + traceable",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "REJECTED_CLAIMS list non-empty",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "Nash-solving overclaim NOT in allowed claims",
+        "passed": true,
+        "detail": "allowed_blob: the system validates user-entered games and candidate equilibria. the system con..."
+      },
+      {
+        "name": "Module docstring labels EML as optional",
+        "passed": true,
+        "detail": ""
+      }
+    ],
+    "pass_2_math_correctness": [
+      {
+        "name": "PD (Defect,Defect): epsilon == 0",
+        "passed": true,
+        "detail": "eps=0.0"
+      },
+      {
+        "name": "Matching_Pennies (0.5,0.5): epsilon == 0",
+        "passed": true,
+        "detail": "eps=0.0"
+      },
+      {
+        "name": "Expected payoff = p^T U1 q",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "Coboundary shape = (n_edges, n_nodes) for d=1",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "L_F = delta^T delta",
+        "passed": true,
+        "detail": ""
+      }
+    ],
+    "pass_3_implementation_integrity": [
+      {
+        "name": "Module GameInputSchema present",
+        "passed": true,
+        "detail": "type=type"
+      },
+      {
+        "name": "Module CandidateEquilibriumSchema present",
+        "passed": true,
+        "detail": "type=type"
+      },
+      {
+        "name": "Module GameParser present",
+        "passed": true,
+        "detail": "type=type"
+      },
+      {
+        "name": "Module EquilibriumValidator present",
+        "passed": true,
+        "detail": "type=type"
+      },
+      {
+        "name": "Module EquilibriumSignatureBuilder present",
+        "passed": true,
+        "detail": "type=type"
+      },
+      {
+        "name": "Module PlayerActionGraphBuilder present",
+        "passed": true,
+        "detail": "type=type"
+      },
+      {
+        "name": "Module CellularSheafBuilder present",
+        "passed": true,
+        "detail": "type=type"
+      },
+      {
+        "name": "Module RestrictionMapBuilder present",
+        "passed": true,
+        "detail": "type=type"
+      },
+      {
+        "name": "Module CoboundaryBuilder present",
+        "passed": true,
+        "detail": "type=type"
+      },
+      {
+        "name": "Module SheafLaplacianBuilder present",
+        "passed": true,
+        "detail": "type=type"
+      },
+      {
+        "name": "Module SimplexStrategyState present",
+        "passed": true,
+        "detail": "type=type"
+      },
+      {
+        "name": "Module SphereDiagnostic present",
+        "passed": true,
+        "detail": "type=type"
+      },
+      {
+        "name": "Module GeneratedSheafGNNLayer present",
+        "passed": true,
+        "detail": "type=type"
+      },
+      {
+        "name": "Module OptionalEMLExporter present",
+        "passed": true,
+        "detail": "type=type"
+      },
+      {
+        "name": "Module AuditReportWriter present",
+        "passed": true,
+        "detail": "type=type"
+      },
+      {
+        "name": "Artifact validated_game.json produced",
+        "passed": true,
+        "detail": "/tmp/v10_final_audit/audit_pd_run/validated_game.json"
+      },
+      {
+        "name": "Artifact equilibrium_signature.json produced",
+        "passed": true,
+        "detail": "/tmp/v10_final_audit/audit_pd_run/equilibrium_signature.json"
+      },
+      {
+        "name": "Artifact player_action_graph.json produced",
+        "passed": true,
+        "detail": "/tmp/v10_final_audit/audit_pd_run/player_action_graph.json"
+      },
+      {
+        "name": "Artifact cellular_sheaf.json produced",
+        "passed": true,
+        "detail": "/tmp/v10_final_audit/audit_pd_run/cellular_sheaf.json"
+      },
+      {
+        "name": "Artifact sheaf_laplacian.npy produced",
+        "passed": true,
+        "detail": "/tmp/v10_final_audit/audit_pd_run/sheaf_laplacian.npy"
+      },
+      {
+        "name": "Artifact generated_equations.tex produced",
+        "passed": true,
+        "detail": "/tmp/v10_final_audit/audit_pd_run/generated_equations.tex"
+      },
+      {
+        "name": "Artifact generated_module.py produced",
+        "passed": true,
+        "detail": "/tmp/v10_final_audit/audit_pd_run/generated_module.py"
+      },
+      {
+        "name": "Artifact eml_export_tree.json produced",
+        "passed": true,
+        "detail": "/tmp/v10_final_audit/audit_pd_run/eml_export_tree.json"
+      },
+      {
+        "name": "Artifact eml_validation_report.json produced",
+        "passed": true,
+        "detail": "/tmp/v10_final_audit/audit_pd_run/eml_validation_report.json"
+      },
+      {
+        "name": "Artifact run_summary.json produced",
+        "passed": true,
+        "detail": "/tmp/v10_final_audit/audit_pd_run/run_summary.json"
+      }
+    ],
+    "pass_4_numerical_stability": [
+      {
+        "name": "h_row finite + sums to 1",
+        "passed": "True",
+        "detail": ""
+      },
+      {
+        "name": "h_col finite + sums to 1",
+        "passed": "True",
+        "detail": ""
+      },
+      {
+        "name": "L_F symmetric",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "L_F PSD (smallest eig >= -1e-9)",
+        "passed": true,
+        "detail": "smallest eig = 0.000e+00"
+      },
+      {
+        "name": "EML cross-check error < 1e-6 (when available)",
+        "passed": true,
+        "detail": "E1=0.0, E2=0.0"
+      }
+    ],
+    "pass_5_reproducibility": [
+      {
+        "name": "Final h_row matches across runs (same seed)",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "Final h_col matches across runs (same seed)",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "L_F matches across runs",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "validated_game.json byte-identical",
+        "passed": true,
+        "detail": "sha256 prefix = 1d74f9d4abe7"
+      }
+    ],
+    "pass_6_bunn_bundle_math": [
+      {
+        "name": "Bundle stalk dim d = 2",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "All O_v are orthogonal (O O^T = I) at machine precision",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "L_B = O^T (L_graph \u2297 I_d) O at 1e-10",
+        "passed": true,
+        "detail": "max abs err = 0.00e+00"
+      },
+      {
+        "name": "L_B is symmetric",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "L_B is PSD",
+        "passed": true,
+        "detail": "smallest eig = -2.827e-16"
+      }
+    ],
+    "pass_7_baselines_and_ablation": [
+      {
+        "name": "BuNN layer preserves simplex (h sums to 1, finite)",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "NoSheaf baseline preserves simplex",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "GCN baseline preserves simplex",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "GAT baseline preserves simplex",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "Ablation harness returned all 5 configs",
+        "passed": true,
+        "detail": ""
+      }
+    ],
+    "pass_8_mxn_game_support": [
+      {
+        "name": "RPS 3x3: |V|=6, |E|=9",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "RPS 3x3: L_F symmetric + PSD",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "RPS 3x3: uniform play is exact NE (eps == 0)",
+        "passed": true,
+        "detail": "eps = 0.0"
+      },
+      {
+        "name": "Chicken 3x2: |V|=5, |E|=6",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "Chicken 3x2: L_F symmetric + PSD",
+        "passed": true,
+        "detail": ""
+      }
+    ],
+    "pass_9_stronger_eml_audit": [
+      {
+        "name": "StrongEMLAudit has field `max_absolute_error`",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "StrongEMLAudit has field `mean_absolute_error`",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "StrongEMLAudit has field `primitives_used`",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "StrongEMLAudit has field `exact_primitives`",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "StrongEMLAudit has field `surrogate_primitives`",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "StrongEMLAudit has field `numerical_guard_primitives`",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "StrongEMLAudit has field `unsupported_primitives`",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "EML validation_pass at 1e-6 tolerance",
+        "passed": true,
+        "detail": "max_err=0.00e+00"
+      }
+    ],
+    "pass_10_game_family_benchmark": [
+      {
+        "name": "All 5 families \u00d7 5 configs = 25 entries",
+        "passed": true,
+        "detail": "got 25"
+      },
+      {
+        "name": "All 5 game families exercised",
+        "passed": true,
+        "detail": "got {'anti_coordination', 'zero_sum', 'dominance', 'coordination', 'general_sum_random'}"
+      },
+      {
+        "name": "All entries: 100% simplex-valid",
+        "passed": true,
+        "detail": "min=100.0%"
+      },
+      {
+        "name": "All entries: 100% finite outputs",
+        "passed": true,
+        "detail": ""
+      }
+    ],
+    "pass_11_v3_grammar_correctness": [
+      {
+        "name": "grid_small produces 25 valid candidates",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "Random sampling deterministic under seed",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "Invalid spec (rule3 violation) is rejected",
+        "passed": true,
+        "detail": "why=rule3: bunn_transport_message requires compatibility_operator=bunn_transport_LB"
+      },
+      {
+        "name": "All grid_small specs are JSON-serializable",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "Rule 12: sphere_diagnostic_only as simplex map is rejected",
+        "passed": true,
+        "detail": ""
+      }
+    ],
+    "pass_12_v3_runner_numerical_correctness": [
+      {
+        "name": "All grid candidates produce finite outputs on PD",
+        "passed": true,
+        "detail": "25/25 finite"
+      },
+      {
+        "name": "All grid candidates preserve simplex constraint on PD",
+        "passed": true,
+        "detail": "25/25 simplex-valid"
+      },
+      {
+        "name": "Composite score returns finite values for valid candidates",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "lambda_sheaf=0 with cellular_sheaf == compatibility=none",
+        "passed": true,
+        "detail": ""
+      }
+    ],
+    "pass_13_v3_search_and_selection": [
+      {
+        "name": "Architecture search deterministic across runs",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "Search summary contains explicit score caveat",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "Best spec is one of the valid candidates",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "Best score is finite",
+        "passed": "True",
+        "detail": ""
+      }
+    ],
+    "pass_14_v3_heldout_eval": [
+      {
+        "name": "All 7 game families exercised as held-out",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "All held-out folds have leakage_check_passed=True",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "Each fold has selection_set_size = 6 families \u00d7 n_per_family",
+        "passed": true,
+        "detail": ""
+      }
+    ],
+    "pass_15_v3_emitter_and_claim_boundary": [
+      {
+        "name": "Best module emits + imports + runs forward",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "Search summary contains NO Nash-solving overclaim",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "Search summary contains NO convergence-guarantee overclaim",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "Default v3 weights sum to 1.0",
+        "passed": true,
+        "detail": ""
+      }
+    ],
+    "pass_16_gnn_translation_layer": [
+      {
+        "name": "GNN_IR has all 13 required fields",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "All 11 static GNN_IR audit checks pass for valid candidate",
+        "passed": true,
+        "detail": "failed=[]"
+      },
+      {
+        "name": "Equations LaTeX uses graph-node v=(i,a),w=(j,b) indexing",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "BuNN labeled arxiv_preprint (NOT peer_reviewed_source)",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "Check 9 catches sheaf_inconsistency_message + compat=none (no faking)",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "emit_v3_artifacts: all 15 GNN_IR checks pass",
+        "passed": true,
+        "detail": "failed=[]"
+      },
+      {
+        "name": "All 4 required emission files written",
+        "passed": true,
+        "detail": "present=['__pycache__', 'best_generated_gnn_module.py', 'generated_code_plan.json', 'generated_equations.tex', 'gnn_ir.json']"
+      }
+    ]
+  },
+  "allowed_claims": [
+    "The system validates user-entered games and candidate equilibria.",
+    "The system constructs equilibrium signatures from payoff/deviation metrics.",
+    "The system builds a player-action graph from a finite normal-form game.",
+    "The system equips that graph with a cellular sheaf using payoff-derived restriction maps.",
+    "The system performs sheaf-structured message passing with simplex-preserving strategy updates.",
+    "The system optionally exports generated equations to EML normal form for symbolic auditability.",
+    "The system evaluates outputs using exploitability, CCE-style gaps, and distance-to-equilibrium diagnostics."
+  ],
+  "rejected_claims": [
+    "This proves that GNNs solve Nash equilibria.",
+    "This is a new Nash theorem.",
+    "EML is a peer-reviewed journal foundation.",
+    "The sheaf layer proves convergence.",
+    "The manifold layer proves convergence.",
+    "The generated GNN is guaranteed to solve all games.",
+    "The EML Calculator is evidence of game-theoretic correctness."
+  ]
+}

@@ -1,0 +1,225 @@
+{
+  "version": "EqGNN Compiler v0.1.0-alpha",
+  "passes": {
+    "pass_A_sheaf_math_first_principles": {
+      "checks": [
+        {
+          "name": "delta_F module shape (4,4)",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "delta_F values match independent derivation",
+          "pass": true,
+          "detail": "max abs err = 0.00e+00"
+        },
+        {
+          "name": "L_F = delta^T delta",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "L_F matches block formula [[D1, -M], [-M^T, D2]]",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "L_F eigenvalues all >= 0 within 1e-10",
+          "pass": true,
+          "detail": "min=0.000e+00"
+        },
+        {
+          "name": "Energy identity x^T L_F x = ||delta_F x||^2",
+          "pass": true,
+          "detail": ""
+        }
+      ]
+    },
+    "pass_B_bunn_bundle_first_principles": {
+      "checks": [
+        {
+          "name": "All O_v orthogonal (O_v O_v^T = I_d) at machine precision",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "All O_v are rotations (det = +1 to 1e-12)",
+          "pass": true,
+          "detail": "dets = [1.0, 1.0, 1.0, 1.0]"
+        },
+        {
+          "name": "L_B (module) = L_B (independent factorization) at 1e-10",
+          "pass": true,
+          "detail": "max abs err = 0.00e+00"
+        },
+        {
+          "name": "L_B eigenvalues >= 0 (PSD)",
+          "pass": true,
+          "detail": "min=-4.198e-16"
+        },
+        {
+          "name": "L_B is symmetric to 1e-12",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Trivial bundle (O_v = I): L_B reduces to L_graph \u2297 I_d",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Heat kernel H_B(t)=exp(-t L_B) is symmetric for small t",
+          "pass": true,
+          "detail": "max(H - H^T) = 1.39e-17"
+        },
+        {
+          "name": "Heat kernel H_B(t) entries are real, with eigenvalues in (0, 1] for t>0",
+          "pass": true,
+          "detail": "eig range = [0.670, 1.000]"
+        }
+      ]
+    },
+    "pass_C_canonical_nash_facts": {
+      "checks": [
+        {
+          "name": "PD (Defect, Defect): epsilon == 0",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Stag_Hunt (Stag, Stag): epsilon == 0",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Matching_Pennies (0.5, 0.5): epsilon == 0",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "BotS (Opera, Opera): epsilon == 0",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "BotS mixed NE (2/3, 1/3) x (1/3, 2/3): epsilon ~ 0",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "RPS 3x3 (1/3, 1/3, 1/3) uniform: epsilon == 0",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "RPS 3x3 pure (Rock, Rock): epsilon > 0",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "PD (Cooperate, Cooperate): epsilon == 4 (cooperation is exploitable)",
+          "pass": true,
+          "detail": ""
+        }
+      ]
+    },
+    "pass_D_simplex_preservation_stress": {
+      "checks": [
+        {
+          "name": "no_sheaf: 200 layers @ eta=2.0, lam=0.5 -> still on simplex",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "cellular_sheaf: 200 layers @ eta=2.0, lam=0.5 -> still on simplex",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "bunn_bundle: 200 layers @ eta=2.0, lam=0.5 -> still on simplex",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "gcn_baseline: 200 layers @ eta=2.0, lam=0.5 -> still on simplex",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "gat_baseline: 200 layers @ eta=2.0, lam=0.5 -> still on simplex",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Sphere embedding has unit norm for 50 extreme h",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Softmax robust under |z|~1000 across 50 random samples",
+          "pass": true,
+          "detail": ""
+        }
+      ]
+    },
+    "pass_E_byte_reproducibility": {
+      "checks": [
+        {
+          "name": "validated_game.json: byte-identical across runs",
+          "pass": true,
+          "detail": "sha256 prefix=1d74f9d4abe7"
+        },
+        {
+          "name": "equilibrium_signature.json: byte-identical across runs",
+          "pass": true,
+          "detail": "sha256 prefix=82bd43c077a8"
+        },
+        {
+          "name": "player_action_graph.json: byte-identical across runs",
+          "pass": true,
+          "detail": "sha256 prefix=1b1b233b6f44"
+        },
+        {
+          "name": "cellular_sheaf.json: byte-identical across runs",
+          "pass": true,
+          "detail": "sha256 prefix=2fb2a5f6ba52"
+        },
+        {
+          "name": "generated_equations.tex: byte-identical across runs",
+          "pass": true,
+          "detail": "sha256 prefix=3477e7ebb986"
+        },
+        {
+          "name": "generated_module.py: byte-identical across runs",
+          "pass": true,
+          "detail": "sha256 prefix=f60eb7e91975"
+        },
+        {
+          "name": "run_summary.json: byte-identical across runs",
+          "pass": true,
+          "detail": "sha256 prefix=541ce427a14d"
+        },
+        {
+          "name": "sheaf_laplacian.npy: numpy-equal",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Ablation harness deterministic (h, epsilon equal across runs)",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Game-family benchmark deterministic across runs",
+          "pass": true,
+          "detail": ""
+        }
+      ]
+    }
+  },
+  "totals": {
+    "passed": 39,
+    "total": 39,
+    "overall": "PASS"
+  }
+}

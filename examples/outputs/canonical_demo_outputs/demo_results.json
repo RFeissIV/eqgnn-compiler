@@ -1,0 +1,18 @@
+{
+  "release": "EqGNN Compiler v0.1.0-alpha",
+  "doi": "10.5281/zenodo.20077010",
+  "demo": "Prisoners_Dilemma 2x2",
+  "epsilon_initial": 0.0,
+  "epsilon_final": 1.0919629733763259e-07,
+  "h_row_final": [
+    5.4598145678105805e-08,
+    0.9999999454018543
+  ],
+  "h_col_final": [
+    5.4598145678105805e-08,
+    0.9999999454018543
+  ],
+  "simplex_valid_row": true,
+  "simplex_valid_col": true,
+  "claim_boundary": "This demo does not prove that GNNs solve Nash equilibria. It validates a known NE with an exploitability metric and runs a simplex-preserving update with cellular-sheaf regularization."
+}

@@ -1,0 +1,71 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  test:
+    name: Python ${{ matrix.python-version }}
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.10", "3.11", "3.12"]
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python ${{ matrix.python-version }}
+        uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Compile main module
+        run: python -m py_compile eqgnn_compiler.py
+
+      - name: Compile companion EML oracle module
+        run: python -m py_compile eml_oracle.py
+
+      - name: Run built-in test suite (default mode)
+        run: python eqgnn_compiler.py --run-tests
+
+      - name: Run built-in test suite (with EML oracle)
+        env:
+          ENABLE_EML_ORACLE: "1"
+        run: python eqgnn_compiler.py --run-tests
+
+      # The compiler exposes the demo runner via --run-demos (plural), and
+      # argparse abbreviation matching also accepts --run-demo (singular).
+      # Both forms are kept here so docs and shells using either form succeed.
+      - name: Run canonical demos (--run-demos)
+        run: python eqgnn_compiler.py --run-demos --outdir _ci_demos
+
+      - name: Run single-flag canonical demo (--run-demo via argparse abbreviation)
+        run: python eqgnn_compiler.py --run-demo --outdir _ci_demo
+
+      - name: Run canonical demo example script
+        run: python examples/run_canonical_demo.py
+
+      - name: Run internal 16-pass audit
+        env:
+          ENABLE_EML_ORACLE: "1"
+        run: python eqgnn_compiler.py --run-audit --outdir _ci_audit
+
+      - name: Run first-principles regression v1
+        env:
+          ENABLE_EML_ORACLE: "1"
+        run: python independent_five_pass_audit_v1.py
+
+      - name: Run first-principles regression v2
+        env:
+          ENABLE_EML_ORACLE: "1"
+        run: python independent_five_pass_audit_v2.py

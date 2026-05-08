@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using these metadata."
+title: "EqGNN Compiler"
+version: "v0.1.0-alpha"
+doi: "10.5281/zenodo.20077010"
+date-released: "2026-05-08"
+type: software
+authors:
+  - family-names: "Feiss"
+    given-names: "Richard"
+license: "MIT"
+repository-code: "https://github.com/RFeissIV/eqgnn-compiler"
+abstract: >
+  EqGNN Compiler is an alpha research-software prototype that compiles
+  finite-game payoff/equilibrium structure into auditable, sheaf-structured,
+  simplex-preserving GNN update rules. It is NOT a Nash solver, NOT a
+  convergence proof, and NOT a peer-reviewed publication. It validates
+  finite games and candidate equilibria using equilibrium-relevant metrics
+  (exploitability, CCE-style gap, simplex violation, distance-to-equilibrium,
+  stability). Optional experimental components include a bundle-neural-layer
+  geometric ablation, a bounded architecture generator with mandatory typed
+  intermediate representation, and an EML normal-form symbolic export.
+keywords:
+  - graph neural networks
+  - game theory
+  - Nash equilibrium
+  - cellular sheaves
+  - research software
+  - equilibrium dynamics

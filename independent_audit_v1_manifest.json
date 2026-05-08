@@ -1,0 +1,219 @@
+{
+  "passes": {
+    "pass_A_sheaf_math_first_principles": {
+      "checks": [
+        {
+          "name": "delta_F (independent) shape (4, 4)",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "delta_F module shape matches independent",
+          "pass": true,
+          "detail": "mod=(4, 4)  ref=(4, 4)"
+        },
+        {
+          "name": "delta_F values match (independent)",
+          "pass": true,
+          "detail": "max abs err = 0.00e+00"
+        },
+        {
+          "name": "L_F = delta^T delta (independent)",
+          "pass": true,
+          "detail": "max abs err = 0.00e+00"
+        },
+        {
+          "name": "L_F matches advisor block formula  [[D1, -M], [-M^T, D2]]",
+          "pass": true,
+          "detail": "max abs err = 0.00e+00"
+        },
+        {
+          "name": "L_F eigenvalues all >= 0 (within 1e-10)",
+          "pass": true,
+          "detail": "min=0.000e+00, max=1.800e+01"
+        },
+        {
+          "name": "L_F symmetric to 1e-12",
+          "pass": true,
+          "detail": "max(L - L^T) = 0.00e+00"
+        },
+        {
+          "name": "Energy identity x^T L_F x = ||delta_F x||^2",
+          "pass": true,
+          "detail": "lhs=5.303775, rhs=5.303775"
+        }
+      ]
+    },
+    "pass_B_canonical_nash_facts": {
+      "checks": [
+        {
+          "name": "PD (Defect,Defect): epsilon == 0",
+          "pass": true,
+          "detail": "eps=0.0, eps1=0.0, eps2=0.0"
+        },
+        {
+          "name": "PD (Cooperate,Cooperate): epsilon > 0 (cooperation is exploitable)",
+          "pass": true,
+          "detail": "eps=4.000"
+        },
+        {
+          "name": "Stag_Hunt (Stag,Stag): epsilon == 0",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Stag_Hunt (Hare,Hare): epsilon == 0 (second pure NE)",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Matching_Pennies (0.5,0.5): epsilon == 0",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Matching_Pennies pure (H,H): epsilon > 0",
+          "pass": true,
+          "detail": "eps=2.0"
+        },
+        {
+          "name": "BotS (Opera,Opera): epsilon == 0",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "BotS mixed NE (2/3,1/3) x (1/3,2/3): epsilon ~ 0",
+          "pass": true,
+          "detail": "eps=0.0"
+        }
+      ]
+    },
+    "pass_C_simplex_preservation_stress": {
+      "checks": [
+        {
+          "name": "h_row, h_col remain finite over 200 layers",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "h_row, h_col remain on simplex (sum to 1) over 200 layers",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "h_row, h_col remain non-negative over 200 layers",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "softmax robustness: 50 random z with |z|~1000 all yield simplex",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Sphere embedding has unit norm for 50 random h",
+          "pass": true,
+          "detail": ""
+        }
+      ]
+    },
+    "pass_D_eml_export_cross_check": {
+      "checks": [
+        {
+          "name": "Prisoners_Dilemma: EML export available + numerical match",
+          "pass": true,
+          "detail": "E1=0.00e+00, E2=0.00e+00, row_stoch=True"
+        },
+        {
+          "name": "Stag_Hunt: EML export available + numerical match",
+          "pass": true,
+          "detail": "E1=0.00e+00, E2=0.00e+00, row_stoch=True"
+        },
+        {
+          "name": "Matching_Pennies: EML export available + numerical match",
+          "pass": true,
+          "detail": "E1=0.00e+00, E2=0.00e+00, row_stoch=True"
+        },
+        {
+          "name": "Battle_of_the_Sexes: EML export available + numerical match",
+          "pass": true,
+          "detail": "E1=0.00e+00, E2=0.00e+00, row_stoch=True"
+        },
+        {
+          "name": "EML primitive table covers required statuses",
+          "pass": true,
+          "detail": "seen=['composite_exact', 'composite_named', 'exact', 'exact_on_positive', 'numerical_guard', 'smooth_surrogate', 'smooth_template', 'vector_template']"
+        },
+        {
+          "name": "max is numerical_guard (not exact_eml)",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "argmax is numerical_guard (not exact_eml)",
+          "pass": true,
+          "detail": ""
+        }
+      ]
+    },
+    "pass_E_byte_reproducibility": {
+      "checks": [
+        {
+          "name": "validated_game.json: byte-identical across runs",
+          "pass": true,
+          "detail": "sha256 prefix=1d74f9d4abe7, equal=True"
+        },
+        {
+          "name": "equilibrium_signature.json: byte-identical across runs",
+          "pass": true,
+          "detail": "sha256 prefix=82bd43c077a8, equal=True"
+        },
+        {
+          "name": "player_action_graph.json: byte-identical across runs",
+          "pass": true,
+          "detail": "sha256 prefix=1b1b233b6f44, equal=True"
+        },
+        {
+          "name": "cellular_sheaf.json: byte-identical across runs",
+          "pass": true,
+          "detail": "sha256 prefix=2fb2a5f6ba52, equal=True"
+        },
+        {
+          "name": "generated_equations.tex: byte-identical across runs",
+          "pass": true,
+          "detail": "sha256 prefix=3477e7ebb986, equal=True"
+        },
+        {
+          "name": "generated_module.py: byte-identical across runs",
+          "pass": true,
+          "detail": "sha256 prefix=f60eb7e91975, equal=True"
+        },
+        {
+          "name": "run_summary.json: byte-identical across runs",
+          "pass": true,
+          "detail": "sha256 prefix=541ce427a14d, equal=True"
+        },
+        {
+          "name": "sheaf_laplacian.npy: numpy-equal across runs",
+          "pass": true,
+          "detail": "shape=(4, 4)"
+        },
+        {
+          "name": "Final states equal across runs (h_row)",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Final states equal across runs (h_col)",
+          "pass": true,
+          "detail": ""
+        }
+      ]
+    }
+  },
+  "totals": {
+    "passed": 38,
+    "total": 38,
+    "overall": "PASS"
+  }
+}

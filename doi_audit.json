@@ -1,0 +1,40 @@
+{
+  "_meta": {
+    "audit_subject": "EqGNN Compiler v0.1.0-alpha",
+    "audit_protocol": "DOI verification per the release-packaging DOI-VERIFICATION REQUIREMENT",
+    "audit_method": "1) extract DOI strings from release files; 2) check DOI syntax; 3) attempt resolution via web search and direct fetch; 4) record resolution result",
+    "audit_tool": "web_search via the release-packaging session"
+  },
+  "dois": [
+    {
+      "doi": "10.5281/zenodo.20077010",
+      "appears_in": [
+        "README.md",
+        "MATHEMATICAL_ARCHITECTURE.md",
+        "CITATION.cff",
+        ".zenodo.json",
+        "release_manifest.json",
+        "RELEASE_NOTES_v0.1.0-alpha.md",
+        "examples/run_canonical_demo.py (demo_results.json output)"
+      ],
+      "syntax_valid": true,
+      "syntax_check": "matches DOI regex 10\\.5281/zenodo\\.\\d+",
+      "resolution_attempted": true,
+      "resolution_method": "web_search 'zenodo.org record 20077010 EqGNN' + 'doi 10.5281/zenodo.20077010'",
+      "resolution_results": "no matching Zenodo record found in web search; the search index returned only unrelated papers and software records",
+      "resolved": false,
+      "status": "user_supplied_or_reserved_doi_unverified",
+      "action": "included only as user-supplied DOI; do not claim public DOI resolution until verified",
+      "remediation_note": "If the user-supplied DOI 10.5281/zenodo.20077010 is a Zenodo-reserved DOI for this release, the user should publish the Zenodo record so the DOI resolves. If the DOI was a typo, the user should replace it with the correct DOI in CITATION.cff, .zenodo.json, README.md, release_manifest.json, RELEASE_NOTES_v0.1.0-alpha.md, examples/run_canonical_demo.py, and re-run this audit."
+    }
+  ],
+  "summary": {
+    "n_dois_found": 1,
+    "n_dois_resolved": 0,
+    "n_dois_unresolved": 1,
+    "n_dois_invalid_syntax": 0,
+    "n_dois_removed": 0,
+    "primary_doi_status": "user_supplied_or_reserved_doi_unverified",
+    "primary_doi_recommendation": "release as alpha with user-supplied-DOI label; do not claim public DOI resolution"
+  }
+}

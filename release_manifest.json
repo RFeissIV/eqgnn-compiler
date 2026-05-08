@@ -1,0 +1,228 @@
+{
+  "name": "EqGNN Compiler",
+  "version": "v0.1.0-alpha",
+  "doi": "10.5281/zenodo.20077010",
+  "doi_status": "user_supplied_or_reserved_doi_unverified",
+  "release_type": "alpha research software",
+  "release_date_utc": "2026-05-08T02:52:06+00:00",
+  "claim_boundary_statement": "This project does not prove that GNNs solve Nash equilibria. It implements a traceable research-software prototype for compiling finite-game payoff/equilibrium structure into sheaf-structured, simplex-preserving GNN update rules and auditing the resulting dynamics with equilibrium-relevant metrics.",
+  "license": "MIT",
+  "license_status": "MIT License present",
+  "repository_url": "https://github.com/RFeissIV/eqgnn-compiler",
+  "citation_status": "CITATION.cff present; repository-code and MIT license populated; no placeholder fields remain",
+  "ci_workflow": ".github/workflows/ci.yml present (Python 3.10, 3.11, 3.12 matrix)",
+  "included_files": [
+    {
+      "name": ".github/workflows/ci.yml",
+      "size_bytes": 2152,
+      "sha256": "bfbb8d928baef6e226f8b0e0f35dcd4d7ccb9231bd2cffa9cd83bc3b0d3b64f4"
+    },
+    {
+      "name": ".zenodo.json",
+      "size_bytes": 1162,
+      "sha256": "e2d9c86e361a25a2aa69620c2b8aff34ec61c6315c2755342629bc18e3171415"
+    },
+    {
+      "name": "CITATION.cff",
+      "size_bytes": 1173,
+      "sha256": "73f2838ee821cf1b6d2a36e646b0b0ff100799050636258618964ec4d023b9e7"
+    },
+    {
+      "name": "LICENSE",
+      "size_bytes": 1065,
+      "sha256": "3038cad7175ee132a2e037e1502884272a7f170ce80e05cb1dc9e6133c588c70"
+    },
+    {
+      "name": "MATHEMATICAL_ARCHITECTURE.md",
+      "size_bytes": 12077,
+      "sha256": "bd0fda16a590a6e92684b60b7110f2882305fa654ee34db766148c9ceff50877"
+    },
+    {
+      "name": "README.md",
+      "size_bytes": 6573,
+      "sha256": "1a2bb049198631e96baee7715d266de62e33542058500f59081d073d270d9310"
+    },
+    {
+      "name": "RELEASE_AUDIT_v0.1.0-alpha.md",
+      "size_bytes": 8353,
+      "sha256": "53f2475dfe5e69721513724779aa71a427e81b54ac694407d299941c590dac04"
+    },
+    {
+      "name": "RELEASE_NOTES_v0.1.0-alpha.md",
+      "size_bytes": 6846,
+      "sha256": "7443be63fc8d61180d8721ae631e76267c3fe28dedaf519412eddb05579959ff"
+    },
+    {
+      "name": "SHA256SUMS.txt",
+      "size_bytes": 2958,
+      "sha256": "773ac9bce276efdd644ec1749c9dfac6a46747b6e1c9b12a5f60b141fefcd2b0"
+    },
+    {
+      "name": "audit_manifest.json",
+      "size_bytes": 16218,
+      "sha256": "6125ef5f78ef836ac9eab0d86ddc111acacfcf5b39782cdefde41340368d7928"
+    },
+    {
+      "name": "audit_report.md",
+      "size_bytes": 8204,
+      "sha256": "226dc5ccebc804ab52a43c9dbee34ff5a80712c545dd96cce0422c292b0ed32d"
+    },
+    {
+      "name": "doi_audit.json",
+      "size_bytes": 2079,
+      "sha256": "765ec14b163b6aa46d54faf9a969c5c87105e1695b143459d0fb6d438692aaaa"
+    },
+    {
+      "name": "eml_oracle.py",
+      "size_bytes": 417877,
+      "sha256": "a3c3d7f466de20b384c073b4a298f658275b595d184c2d08d74bab692373018e"
+    },
+    {
+      "name": "eqgnn_compiler.py",
+      "size_bytes": 266440,
+      "sha256": "c99028a1e5abbff507050eb857e823fcab69c8f0ce410aa6042fd1760ba8884c"
+    },
+    {
+      "name": "examples/README.md",
+      "size_bytes": 2615,
+      "sha256": "69a4c70c2b2f486090e5b33d2554f882ece98651a8679f00c262f4712b334241"
+    },
+    {
+      "name": "examples/outputs/canonical_demo_outputs/audit_metrics.csv",
+      "size_bytes": 193,
+      "sha256": "f7620b2a29a01de56676cc568117e223e136f44b9612381cde6f0da7a2a7a8eb"
+    },
+    {
+      "name": "examples/outputs/canonical_demo_outputs/demo_results.json",
+      "size_bytes": 602,
+      "sha256": "467d980dc33a1fd8b8dc37157f8543a6e33c374bf07e39a2a06d9fe8aae28af7"
+    },
+    {
+      "name": "examples/outputs/canonical_demo_outputs/equilibrium_signature.json",
+      "size_bytes": 157,
+      "sha256": "b848110eba87cddded21cc5153b0dd5085b807575912aecdf48b4b7506997ed3"
+    },
+    {
+      "name": "examples/outputs/canonical_demo_outputs/player_action_graph.json",
+      "size_bytes": 434,
+      "sha256": "c3320819bbeb6587a91a2d5f1cdbcd74ccf995b475f84e513d43b71c866915d9"
+    },
+    {
+      "name": "examples/outputs/canonical_demo_outputs/sheaf_laplacian.npy",
+      "size_bytes": 256,
+      "sha256": "9d43a059e63d3959567901cea49cc1611501ef6d8ff0ee26f17b154d480244e2"
+    },
+    {
+      "name": "examples/run_canonical_demo.py",
+      "size_bytes": 5833,
+      "sha256": "7f62280258c7e5c9e384629e02ecbf7e2b13064c7f09036d63ed9471d4bb34ad"
+    },
+    {
+      "name": "hallucination_prevention_audit.md",
+      "size_bytes": 7004,
+      "sha256": "52d59f1b2000ca14de4add81ed001cff23f038528c6ffe8fe6b0903e6991f6c4"
+    },
+    {
+      "name": "independent_audit_v1_manifest.json",
+      "size_bytes": 6389,
+      "sha256": "47369006e8c55babc9c2b57bb4dae3ebc857f4624b512c6c263ffdff167dda70"
+    },
+    {
+      "name": "independent_audit_v2_manifest.json",
+      "size_bytes": 6190,
+      "sha256": "5e7e99a5cc05b7c87f63b9806413bdf029181f8a6c38de70e7226dd815156ab7"
+    },
+    {
+      "name": "independent_five_pass_audit_v1.py",
+      "size_bytes": 12995,
+      "sha256": "443cb536cef6d9a030201677bb84446be31e892068019efa2f1d46f7f5947862"
+    },
+    {
+      "name": "independent_five_pass_audit_v2.py",
+      "size_bytes": 14787,
+      "sha256": "25fd250260174b22e2d03905f3d35bfeba31197a78b2d6329cad4ae8cc547080"
+    },
+    {
+      "name": "mathematical_soundness_audit.md",
+      "size_bytes": 11545,
+      "sha256": "2e8db409a475f87fbfc170cde14ac62b2033b5ac6194756095b7db631e7bb9d9"
+    },
+    {
+      "name": "provenance_audit.md",
+      "size_bytes": 5440,
+      "sha256": "c14418bccd31204cf8dd17063c161463ecbccbe74023cbeb752bee6fc7a64cdf"
+    },
+    {
+      "name": "reference_audit.json",
+      "size_bytes": 9648,
+      "sha256": "dbebc76360ee2e1480e7c2bbdcc6924d04431addd0638c1938d5ddce7bd3b6bf"
+    },
+    {
+      "name": "release_manifest.json",
+      "size_bytes": 9081,
+      "sha256": "cbc6de00c1bd769832a53bca33b0c3af36a92a20a6e7b6c6b076b58e387d09ec"
+    },
+    {
+      "name": "requirements.txt",
+      "size_bytes": 203,
+      "sha256": "bee379624a61b905e0016755d1a02e52b5b58fdbdcc4c886f3c5f2431d51fcf6"
+    },
+    {
+      "name": "tests/test_eqgnn_compiler.py",
+      "size_bytes": 4205,
+      "sha256": "7c7727c93c8d565457ddd69c71969e35e68f4b4edd563c316cb5d75d7c0aedfc"
+    }
+  ],
+  "excluded_categories": [
+    "__pycache__/",
+    ".pytest_cache/",
+    ".ipynb_checkpoints/",
+    ".DS_Store",
+    "development-history scratch files",
+    "duplicate audit drafts from prior cleanup-audit rounds",
+    "old release ZIPs",
+    "old README/architecture drafts from prior iterations",
+    "old development-version Python files (the companion module is renamed eml_oracle.py and is INCLUDED as a runtime dependency)",
+    "old patch files",
+    "personal notes, screenshots, internal scratch files",
+    "outer wrapper ZIPs containing duplicate top-level files (e.g. files (51).zip wrapper)"
+  ],
+  "tests_run": [
+    "py_compile eqgnn_compiler.py: OK",
+    "py_compile eml_oracle.py: OK",
+    "python eqgnn_compiler.py --run-tests: 109/109 passed",
+    "ENABLE_EML_ORACLE=1 python eqgnn_compiler.py --run-tests: 110/110 passed",
+    "python eqgnn_compiler.py --run-demo (argparse abbreviation of --run-demos): OK",
+    "python eqgnn_compiler.py --run-demos: OK",
+    "python examples/run_canonical_demo.py: OK (5 demo artifacts written)",
+    "ENABLE_EML_ORACLE=1 python eqgnn_compiler.py --run-audit: PASS (16/16 audit passes)",
+    "ENABLE_EML_ORACLE=1 python independent_five_pass_audit_v1.py: 38/38 PASS",
+    "ENABLE_EML_ORACLE=1 python independent_five_pass_audit_v2.py: 39/39 PASS",
+    "ENABLE_EML_ORACLE=1 python eqgnn_compiler.py --generate-architectures: best hash f3f616700b73df22, score 0.000895, leakage check PASS"
+  ],
+  "audit_footprint": {
+    "module_tests_default": "109/109",
+    "module_tests_with_eml_oracle": "110/110",
+    "internal_16_pass_audit": "PASS",
+    "v1_independent_regression": "38/38",
+    "v2_independent_regression": "39/39",
+    "cumulative_with_eml_oracle": "285/285"
+  },
+  "best_architecture": {
+    "search_strategy": "grid_small",
+    "default_seed": 7,
+    "hash": "f3f616700b73df22",
+    "score": 0.000895,
+    "byte_identical_across_runs": true
+  },
+  "claim_boundary_pass": true,
+  "mathematical_soundness_status": "PASS (5/5 pre-packaging passes M1-M5; 5/5 post-packaging passes N1-N5)",
+  "doi_reference_provenance_audit_status": "PASS with caveats: 1 DOI user-supplied unverified; 11 references all classified honestly into the 5 frozen provenance categories; 0 hallucinated metadata; 0 fabricated test counts",
+  "known_limitations": [
+    "DOI 10.5281/zenodo.20077010 is user-supplied and not independently verified to resolve publicly at packaging time",
+    "Bundle (BuNN) layer is a numpy port inspired by an arXiv preprint, not a verified reproduction",
+    "Architecture generator finds best-observed candidate under specified protocol, not a universal optimum",
+    "Alpha research software; not peer-reviewed; not a Nash solver"
+  ],
+  "release_recommendation": "release as alpha"
+}

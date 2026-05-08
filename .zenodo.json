@@ -1,0 +1,24 @@
+{
+  "title": "EqGNN Compiler v0.1.0-alpha",
+  "upload_type": "software",
+  "description": "Alpha research-software prototype for compiling finite-game payoff/equilibrium structure into auditable, sheaf-structured, simplex-preserving GNN update rules. NOT a Nash solver, NOT a convergence proof, NOT a peer-reviewed publication. Validates finite games and candidate equilibria using equilibrium-relevant metrics (exploitability, CCE-style gap, simplex violation, distance-to-equilibrium, stability). Optional experimental components include a bundle-neural-layer geometric ablation, a bounded architecture generator with mandatory typed intermediate representation, and an EML normal-form symbolic export.",
+  "creators": [
+    {
+      "name": "Feiss, Richard"
+    }
+  ],
+  "version": "v0.1.0-alpha",
+  "doi": "10.5281/zenodo.20077010",
+  "keywords": [
+    "graph neural networks",
+    "game theory",
+    "Nash equilibrium",
+    "cellular sheaves",
+    "research software",
+    "equilibrium dynamics"
+  ],
+  "license": "MIT",
+  "_release_packaging_notes": [
+    "doi 10.5281/zenodo.20077010 is user-supplied; resolution status documented in doi_audit.json"
+  ]
+}

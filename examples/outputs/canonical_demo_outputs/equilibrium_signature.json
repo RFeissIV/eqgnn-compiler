@@ -1,0 +1,13 @@
+{
+  "name": "Prisoners_Dilemma",
+  "family": "dominance",
+  "sigma_row": [
+    0.0,
+    1.0
+  ],
+  "sigma_col": [
+    0.0,
+    1.0
+  ],
+  "approx_eps": 0.0
+}

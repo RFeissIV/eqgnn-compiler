@@ -1,0 +1,4 @@
+# EqGNN Compiler v0.1.0-alpha runtime dependencies.
+# The compiler runs on numpy only; PyTorch is a soft optional that is loaded
+# lazily inside the emitted module's __init__ when available.
+numpy>=1.24

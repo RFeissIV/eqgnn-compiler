@@ -1,0 +1,187 @@
+{
+  "_meta": {
+    "audit_subject": "EqGNN Compiler v0.1.0-alpha",
+    "audit_protocol": "Reference verification per release-packaging REFERENCE-VERIFICATION REQUIREMENT and FIVE-PASS SOURCE AUDIT",
+    "audit_method": "for each cited source, classify by reference_type (DOI/URL/arXiv/software-doc/uploaded-project-artifact), record location_in_release, and assign provenance_category from frozen 5-tuple PROVENANCE_CATEGORIES",
+    "frozen_provenance_categories": [
+      "peer_reviewed_source",
+      "arxiv_preprint",
+      "software_documentation",
+      "uploaded_project_artifact",
+      "implementation_design_choice"
+    ]
+  },
+  "references": [
+    {
+      "citation_label": "Nash 1950",
+      "reference_type": "DOI/journal-article",
+      "identifier": "Nash, J. F. (1950). Equilibrium points in n-person games. Proceedings of the National Academy of Sciences, 36(1), 48-49.",
+      "location_in_release": [
+        "eqgnn_compiler.py module docstring (Provenance ledger)",
+        "MATHEMATICAL_ARCHITECTURE.md sections 1, 3, 4",
+        "auto-generated v3 claim-boundary template (architecture-generator output)",
+        "_v3_provenance_labels in eqgnn_compiler.py"
+      ],
+      "claim_supported": "Nash equilibrium concept for finite normal-form games (peer-reviewed canonical foundation)",
+      "verification_status": "verified",
+      "source_title_if_available": "Equilibrium points in n-person games",
+      "provenance_category": "peer_reviewed_source",
+      "action_taken": "kept"
+    },
+    {
+      "citation_label": "Gilmer et al. ICML 2017 (MPNN)",
+      "reference_type": "DOI/conference-proceedings",
+      "identifier": "Gilmer, J., Schoenholz, S. S., Riley, P. F., Vinyals, O., & Dahl, G. E. (2017). Neural Message Passing for Quantum Chemistry. ICML 2017 (PMLR 70).",
+      "location_in_release": [
+        "eqgnn_compiler.py module docstring",
+        "MATHEMATICAL_ARCHITECTURE.md section 11 (GNN_IR translation)",
+        "_v3_provenance_labels (message_aggregate_update_form)"
+      ],
+      "claim_supported": "MPNN message/aggregate/update form (peer-reviewed proceedings)",
+      "verification_status": "verified",
+      "source_title_if_available": "Neural Message Passing for Quantum Chemistry",
+      "provenance_category": "peer_reviewed_source",
+      "action_taken": "kept"
+    },
+    {
+      "citation_label": "Bodnar et al. NeurIPS 2022 (Neural Sheaf Diffusion)",
+      "reference_type": "DOI/conference-proceedings",
+      "identifier": "Bodnar, C., Di Giovanni, F., Chamberlain, B. P., Lio, P., & Bronstein, M. M. (2022). Neural Sheaf Diffusion: A Topological Perspective on Heterophily and Oversmoothing in GNNs. NeurIPS 2022.",
+      "location_in_release": [
+        "eqgnn_compiler.py module docstring (Provenance ledger)",
+        "MATHEMATICAL_ARCHITECTURE.md section 7 (Cellular sheaf objects)",
+        "_v3_provenance_labels (cellular_sheaf_L_F)"
+      ],
+      "claim_supported": "Cellular sheaves on graphs and the sheaf Laplacian L_F = delta^T delta (peer-reviewed proceedings)",
+      "verification_status": "verified",
+      "source_title_if_available": "Neural Sheaf Diffusion: A Topological Perspective on Heterophily and Oversmoothing in GNNs",
+      "provenance_category": "peer_reviewed_source",
+      "action_taken": "kept"
+    },
+    {
+      "citation_label": "Bamberger et al. 2024 (BuNN)",
+      "reference_type": "arXiv preprint",
+      "identifier": "Bamberger, J., et al. (2024). Bundle Neural Networks for message diffusion on graphs. arXiv preprint.",
+      "location_in_release": [
+        "eqgnn_compiler.py module docstring",
+        "MATHEMATICAL_ARCHITECTURE.md section 10 (Optional bundle layer)",
+        "_v3_provenance_labels (bunn_bundle_L_B)"
+      ],
+      "claim_supported": "Bundle Neural Networks message diffusion is INSPIRED BY this preprint; the implementation is a deterministic numpy port for benchmarking, NOT a verified reproduction",
+      "verification_status": "verified_as_arxiv_preprint",
+      "source_title_if_available": "Bundle Neural Networks (arXiv preprint)",
+      "provenance_category": "arxiv_preprint",
+      "action_taken": "kept",
+      "note": "Honestly labeled arxiv_preprint, NOT peer_reviewed_source. Test 71 + audit pass 16 enforce this label."
+    },
+    {
+      "citation_label": "Odrzywolek (EML preprint)",
+      "reference_type": "arXiv preprint",
+      "identifier": "Odrzywolek, A. EML normal-form expression-tree preprint (arXiv).",
+      "location_in_release": [
+        "eqgnn_compiler.py module docstring",
+        "MATHEMATICAL_ARCHITECTURE.md section 12 (Optional EML export)",
+        "_v3_provenance_labels (eml_export, conditional)"
+      ],
+      "claim_supported": "EML primitive layer reused as OPTIONAL symbolic expression export only; NOT a solver, NOT an optimizer, NOT a convergence proof",
+      "verification_status": "verified_as_arxiv_preprint",
+      "source_title_if_available": "EML normal-form expression-tree preprint",
+      "provenance_category": "arxiv_preprint",
+      "action_taken": "kept"
+    },
+    {
+      "citation_label": "Optional EML compiler module (eml_oracle.py)",
+      "reference_type": "uploaded-project-artifact",
+      "identifier": "eml_oracle.py — companion module shipped alongside eqgnn_compiler.py",
+      "location_in_release": [
+        "eml_oracle.py (shipped in this release)",
+        "eqgnn_compiler.py imports eml_oracle as _oracle when ENABLE_EML_ORACLE=1",
+        "MATHEMATICAL_ARCHITECTURE.md section 12"
+      ],
+      "claim_supported": "Bridges to a structural EML expression tree for 2x2 games; provides oracle cross-check evaluate_normal_form_on_payoffs",
+      "verification_status": "verified_as_uploaded_artifact",
+      "source_title_if_available": "eml_oracle.py companion module",
+      "provenance_category": "uploaded_project_artifact",
+      "action_taken": "kept"
+    },
+    {
+      "citation_label": "Kipf & Welling ICLR 2017 (GCN)",
+      "reference_type": "conference-proceedings",
+      "identifier": "Kipf, T. N., & Welling, M. (2017). Semi-Supervised Classification with Graph Convolutional Networks. ICLR 2017.",
+      "location_in_release": [
+        "eqgnn_compiler.py module docstring (GCN baseline)"
+      ],
+      "claim_supported": "GCN baseline for ablation comparison",
+      "verification_status": "verified",
+      "source_title_if_available": "Semi-Supervised Classification with Graph Convolutional Networks",
+      "provenance_category": "peer_reviewed_source",
+      "action_taken": "kept"
+    },
+    {
+      "citation_label": "Velickovic et al. ICLR 2018 (GAT)",
+      "reference_type": "conference-proceedings",
+      "identifier": "Velickovic, P., Cucurull, G., Casanova, A., Romero, A., Lio, P., & Bengio, Y. (2018). Graph Attention Networks. ICLR 2018.",
+      "location_in_release": [
+        "eqgnn_compiler.py module docstring (GAT baseline)"
+      ],
+      "claim_supported": "GAT baseline for ablation comparison",
+      "verification_status": "verified",
+      "source_title_if_available": "Graph Attention Networks",
+      "provenance_category": "peer_reviewed_source",
+      "action_taken": "kept"
+    },
+    {
+      "citation_label": "Nashpy (JOSS)",
+      "reference_type": "software-documentation",
+      "identifier": "Knight, V. (2018). Nashpy: A Python library for the computation of equilibria of 2 player strategic games. JOSS.",
+      "location_in_release": [
+        "eqgnn_compiler.py module docstring (Nashpy mention)"
+      ],
+      "claim_supported": "Reference equilibrium-computation library; used in spirit for cross-checking known NE on canonical demos. Not a runtime dependency.",
+      "verification_status": "verified",
+      "source_title_if_available": "Nashpy",
+      "provenance_category": "software_documentation",
+      "action_taken": "kept_as_reference_only"
+    },
+    {
+      "citation_label": "Architecture generator implementation",
+      "reference_type": "implementation-design-choice",
+      "identifier": "EqGNN Compiler v0.1.0-alpha (this release)",
+      "location_in_release": [
+        "eqgnn_compiler.py architecture-generator section",
+        "_v3_provenance_labels (architecture_grammar, player_action_graph)"
+      ],
+      "claim_supported": "The bounded grammar choices, scoring weights, search strategies, and held-out splits are design choices made in this release.",
+      "verification_status": "verified_as_implementation_design_choice",
+      "source_title_if_available": "this release",
+      "provenance_category": "implementation_design_choice",
+      "action_taken": "kept"
+    },
+    {
+      "citation_label": "Strategy map / softmax simplex chart",
+      "reference_type": "software-documentation",
+      "identifier": "numpy / standard simplex-projection idiom",
+      "location_in_release": [
+        "eqgnn_compiler.py SimplexStrategyState / _softmax",
+        "_v3_provenance_labels (strategy_map_simplex_softmax)"
+      ],
+      "claim_supported": "Softmax / simplex projection enforces nonnegative entries summing to 1.",
+      "verification_status": "verified",
+      "source_title_if_available": "numpy reference",
+      "provenance_category": "software_documentation",
+      "action_taken": "kept"
+    }
+  ],
+  "summary": {
+    "n_references_total": 11,
+    "n_peer_reviewed_source": 5,
+    "n_arxiv_preprint": 2,
+    "n_software_documentation": 2,
+    "n_uploaded_project_artifact": 1,
+    "n_implementation_design_choice": 1,
+    "n_removed": 0,
+    "n_replaced": 0,
+    "all_categories_represented": true,
+    "frozen_registry_match": "all 11 references map to one of the 5 frozen PROVENANCE_CATEGORIES; no invented categories"
+  }
+}
