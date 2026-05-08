@@ -74,7 +74,7 @@ If you use EqGNN Compiler, please cite:
 
 > Feiss, R. (2026). *EqGNN Compiler v0.1.0-alpha* [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.20077010
 
-A `CITATION.cff` file is included for GitHub's citation widget. The DOI `10.5281/zenodo.20077010` is **user-supplied** and was not independently verified to resolve publicly at packaging time. If the Zenodo record is reserved but not yet published, the DOI will resolve once the record is published. See `doi_audit.json` for the verification status.
+A `CITATION.cff` file is included for GitHub citation support.
 
 ## License
 
