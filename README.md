@@ -89,6 +89,10 @@ MIT License. See `LICENSE`.
 - ⚠️ Optional bundle-neural-network (BuNN) layer is **experimental**: it is a numpy port inspired by an arXiv preprint (Bamberger et al., 2024), not a verified reproduction of the upstream PyTorch reference; provenance category is `arxiv_preprint`, not `peer_reviewed_source`.
 - ⚠️ Optional EML symbolic export is **experimental and audit-only**: when `ENABLE_EML_ORACLE=1` is set and a Tier-1 (2×2) game is given, the companion EML-oracle module (shipped as `eml_oracle.py`) is loaded and produces a structural expression-tree dump. EML is **not** a solver. Provenance category is `arxiv_preprint` for the EML preprint and `uploaded_project_artifact` for the companion module.
 
+## Development transparency
+
+Development used AI-assisted coding and audit workflows (Anthropic Claude, OpenAI GPT). All mathematical design, game-theoretic methodology, and architecture decisions were made by the author.
+
 ## Audit and provenance
 
 Every architectural component carries a provenance label drawn from a frozen 5-category registry: `peer_reviewed_source`, `arxiv_preprint`, `software_documentation`, `uploaded_project_artifact`, `implementation_design_choice`. Audit reports list rejected claims (Nash-solving, convergence guarantees, universal optimality, EML-as-solver, fake sheaf, fake bundle) verbatim and assert their absence in output.
